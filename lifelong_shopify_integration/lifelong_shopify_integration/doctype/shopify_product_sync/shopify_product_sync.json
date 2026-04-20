@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-06-19 13:18:13.423369",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "shopify_connector_section",
+  "shopify_url",
+  "column_break_my5s",
+  "shopify_token",
+  "section_break_edrn",
+  "target_url",
+  "price_list",
+  "column_break_nbkw",
+  "target_user",
+  "secret_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_my5s",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shopify_url",
+   "fieldtype": "Data",
+   "label": "Shopify URL"
+  },
+  {
+   "fieldname": "shopify_token",
+   "fieldtype": "Password",
+   "label": "Shopify Token"
+  },
+  {
+   "fieldname": "section_break_edrn",
+   "fieldtype": "Section Break",
+   "label": "Lifelong Erp Connector"
+  },
+  {
+   "fieldname": "target_url",
+   "fieldtype": "Data",
+   "label": "Target URL"
+  },
+  {
+   "fieldname": "column_break_nbkw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "target_user",
+   "fieldtype": "Data",
+   "label": "Target User"
+  },
+  {
+   "fieldname": "secret_key",
+   "fieldtype": "Password",
+   "label": "Secret Key"
+  },
+  {
+   "fieldname": "shopify_connector_section",
+   "fieldtype": "Section Break",
+   "label": "Shopify Connector"
+  },
+  {
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Price List",
+   "options": "Price List",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-06-23 21:20:31.794452",
+ "modified_by": "Administrator",
+ "module": "Lifelong Shopify Integration",
+ "name": "Shopify Product Sync",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
